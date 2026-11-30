@@ -4,4 +4,4 @@
 
 - Created the independent Claudaris arithmetic library
   bounded-integer family.
-- Preserved the validated `pc_` public symbols and C99 contracts.
+- Published the bounded-integer API under the library-specific namespace while retaining C99 behavior.
