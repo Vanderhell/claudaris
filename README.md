@@ -44,7 +44,7 @@ The CMake test option is CLAUDARIS_BUILD_TESTS. The library has no mandatory thi
 
 ## Validation status
 
-The audit test suite directly exercises 46/46 public APIs, including deterministic boundary checks and seeded differential tests. The current audit matrix and hardware status are recorded in [docs/AUDIT.md](docs/AUDIT.md) and [docs/TESTING.md](docs/TESTING.md). A predecessor source revision has historical ESP32-S3 evidence; the namespace-migrated source revision remains `HW NOT VERIFIED`.
+The audit test suite directly exercises 46/46 public APIs, including deterministic boundary checks and seeded differential tests. The current audit matrix and hardware status are recorded in [docs/AUDIT.md](docs/AUDIT.md) and [docs/TESTING.md](docs/TESTING.md). Earlier ESP32-S3 evidence is historical; current hardware status is `HW NOT VERIFIED`.
 
 Detailed overflow, rounding, invalid-input, memory-ownership and state rules are defined by the public headers and API reference. Do not infer them from the product name alone.
 
