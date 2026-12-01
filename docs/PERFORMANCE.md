@@ -1,6 +1,6 @@
 # Performance and footprint
 
-## Historical pre-migration ESP32-S3 measurements (2026-11-11)
+## Historical ESP32-S3 measurements (2026-11-11)
 
 Test target: ESP32-S3 QFN56 rev 0.2, 240 MHz. Arduino CLI 1.4.1, ESP32 Arduino core 3.3.10, `esp32:esp32:ozobot_drvkit`; core release optimization `-Os`. The firmware image is 301,056 bytes (Arduino reports 300,905 bytes program storage); whole-sketch global/static RAM is 22,404 bytes. These totals include the Arduino runtime, validation harness, and fixtures; flash was not isolated to the library.
 
@@ -57,7 +57,7 @@ The firmware passed all 46 representative API checks. Per API: 31 paired samples
 
 Before that historical run, the existing application image was backed up and restored with matching readback verification; persistent data partitions were left untouched.
 
-All cycle and firmware measurements in this file predate the claudaris_ API namespace migration. No hardware validation or benchmark has been run on the migrated source revision.
+All cycle and firmware measurements in this file are historical and describe an earlier firmware build. The current source revision is **HW NOT VERIFIED** and has not been benchmarked.
 
 ## Footprint status
 
