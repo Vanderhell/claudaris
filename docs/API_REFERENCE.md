@@ -12,7 +12,6 @@ Every public function below has an enabled direct test. The listed test files in
 
 **Contract:** Return exact |a-b| as uint64 for any signed int64 inputs.
 
-**Direct tests:** `tests/test_uncovered_api_audit.c`
 
 ## `claudaris_abs_i64_safe_u64`
 
@@ -22,7 +21,6 @@ Every public function below has an enabled direct test. The listed test files in
 
 **Contract:** Return the exact unsigned magnitude of any int64, including INT64_MIN.
 
-**Direct tests:** `tests/test_uncovered_api_audit.c`
 
 ## `claudaris_accumulate_abs_i32`
 
@@ -32,7 +30,6 @@ Every public function below has an enabled direct test. The listed test files in
 
 **Contract:** Add the exact magnitude of value to accumulator; overflow leaves it unchanged.
 
-**Direct tests:** `tests/test_accumulate_abs_i32.c`
 
 ## `claudaris_align_down_u32`
 
@@ -42,7 +39,6 @@ Every public function below has an enabled direct test. The listed test files in
 
 **Contract:** Round value down to a multiple of any positive alignment.
 
-**Direct tests:** `tests/test_align_down_u32.c`
 
 ## `claudaris_align_up_u32`
 
@@ -52,7 +48,6 @@ Every public function below has an enabled direct test. The listed test files in
 
 **Contract:** Round value up to a multiple of any positive alignment.
 
-**Direct tests:** `tests/test_align_up_u32.c`
 
 ## `claudaris_ceil_to_multiple_i32`
 
@@ -62,7 +57,6 @@ Every public function below has an enabled direct test. The listed test files in
 
 **Contract:** Ceiling to a positive multiple; false on invalid step or result overflow.
 
-**Direct tests:** `tests/test_ceil_to_multiple_i32.c`
 
 ## `claudaris_checked_abs_i64`
 
@@ -72,7 +66,6 @@ Every public function below has an enabled direct test. The listed test files in
 
 **Contract:** Store |value| in result. Return false if result is null or the result is not representable (value == INT64_MIN); on failure, do not write output.
 
-**Direct tests:** `tests/test_checked_abs_i64.c`
 
 ## `claudaris_checked_add_i64`
 
@@ -82,7 +75,6 @@ Every public function below has an enabled direct test. The listed test files in
 
 **Contract:** Store a+b exactly. False for null output or signed overflow; failure writes nothing to result.
 
-**Direct tests:** `tests/test_checked_add_i64.c`, `tests/test_uncovered_api_audit.c`
 
 ## `claudaris_checked_add_u64`
 
@@ -92,7 +84,6 @@ Every public function below has an enabled direct test. The listed test files in
 
 **Contract:** Store a+b exactly. False for null output or overflow; failure is atomic.
 
-**Direct tests:** `tests/test_uncovered_api_audit.c`
 
 ## `claudaris_checked_mul_i64`
 
@@ -102,7 +93,6 @@ Every public function below has an enabled direct test. The listed test files in
 
 **Contract:** Store a b exactly. False on signed overflow or null output; failure leaves output unchanged.
 
-**Direct tests:** `tests/test_checked_mul_i64.c`, `tests/test_uncovered_api_audit.c`
 
 ## `claudaris_checked_mul_u64`
 
@@ -112,7 +102,6 @@ Every public function below has an enabled direct test. The listed test files in
 
 **Contract:** Store a b exactly. False for null output or overflow; failure is atomic.
 
-**Direct tests:** `tests/test_uncovered_api_audit.c`
 
 ## `claudaris_checked_neg_i64`
 
@@ -122,7 +111,6 @@ Every public function below has an enabled direct test. The listed test files in
 
 **Contract:** Store -value exactly; false for null output or INT64_MIN, preserving output.
 
-**Direct tests:** `tests/test_checked_neg_i64.c`
 
 ## `claudaris_checked_shl_i32`
 
@@ -132,7 +120,6 @@ Every public function below has an enabled direct test. The listed test files in
 
 **Contract:** Store value 2^shift exactly. False for shift >= 32, int32_t overflow, or null output; failure leaves output unchanged.
 
-**Direct tests:** `tests/test_checked_shl_i32.c`, `tests/test_uncovered_api_audit.c`
 
 ## `claudaris_checked_shl_u32`
 
@@ -142,7 +129,6 @@ Every public function below has an enabled direct test. The listed test files in
 
 **Contract:** Exact uint32_t left shift. False for shift >= 32, discarded high bits, or null output; on failure output is unchanged.
 
-**Direct tests:** `tests/test_checked_shl_u32.c`, `tests/test_uncovered_api_audit.c`
 
 ## `claudaris_checked_sub_i64`
 
@@ -152,7 +138,6 @@ Every public function below has an enabled direct test. The listed test files in
 
 **Contract:** Store a-b exactly. False for null output or signed overflow; failure writes nothing to result.
 
-**Direct tests:** `tests/test_checked_sub_i64.c`, `tests/test_uncovered_api_audit.c`
 
 ## `claudaris_checked_sub_u64`
 
@@ -162,7 +147,6 @@ Every public function below has an enabled direct test. The listed test files in
 
 **Contract:** Store a-b exactly. False for null output or underflow; failure is atomic.
 
-**Direct tests:** `tests/test_uncovered_api_audit.c`
 
 ## `claudaris_floor_to_multiple_i32`
 
@@ -172,7 +156,6 @@ Every public function below has an enabled direct test. The listed test files in
 
 **Contract:** Floor to a positive multiple; false on invalid step or result overflow.
 
-**Direct tests:** `tests/test_floor_to_multiple_i32.c`
 
 ## `claudaris_fraction_compare_i32`
 
@@ -182,7 +165,6 @@ Every public function below has an enabled direct test. The listed test files in
 
 **Contract:** Compare exact fractions; writes -1, 0, or 1. Zero denominator fails.
 
-**Direct tests:** `tests/test_fraction_compare_i32.c`
 
 ## `claudaris_is_aligned_u32`
 
@@ -192,7 +174,6 @@ Every public function below has an enabled direct test. The listed test files in
 
 **Contract:** Return whether value is divisible by a positive alignment; zero is false.
 
-**Direct tests:** `tests/test_is_aligned_u32.c`
 
 ## `claudaris_lookup_clamped_i32`
 
@@ -202,7 +183,6 @@ Every public function below has an enabled direct test. The listed test files in
 
 **Contract:** Return table[clamp(index, 0, count-1)]; invalid arguments leave value unchanged. table must reference count readable elements.
 
-**Direct tests:** `tests/test_lookup_clamped_i32.c`
 
 ## `claudaris_mask_range_u64`
 
@@ -212,7 +192,6 @@ Every public function below has an enabled direct test. The listed test files in
 
 **Contract:** Build a mask for inclusive LSB-zero interval [first_bit,last_bit].
 
-**Direct tests:** `tests/test_uncovered_api_audit.c`
 
 ## `claudaris_nearest_multiple_u32`
 
@@ -222,7 +201,6 @@ Every public function below has an enabled direct test. The listed test files in
 
 **Contract:** Round to nearest positive multiple; exact ties choose the even multiple index.
 
-**Direct tests:** `tests/test_nearest_multiple_u32.c`, `tests/test_nearest_multiple_u32_extra2.c`
 
 ## `claudaris_offset_range_check_u32`
 
@@ -232,7 +210,6 @@ Every public function below has an enabled direct test. The listed test files in
 
 **Contract:** Check the half-open span [offset, offset + length) against capacity. An empty span at offset == capacity is valid.
 
-**Direct tests:** `tests/test_offset_range_check_u32.c`
 
 ## `claudaris_period_align_u32`
 
@@ -242,7 +219,6 @@ Every public function below has an enabled direct test. The listed test files in
 
 **Contract:** First origin + k period at or after time; false on invalid input/overflow.
 
-**Direct tests:** `tests/test_period_align_u32.c`
 
 ## `claudaris_period_floor_u32`
 
@@ -252,7 +228,6 @@ Every public function below has an enabled direct test. The listed test files in
 
 **Contract:** Greatest origin + k period <= time for k>=0; false when none exists.
 
-**Direct tests:** `tests/test_period_floor_u32.c`
 
 ## `claudaris_range_center_i32`
 
@@ -262,7 +237,6 @@ Every public function below has an enabled direct test. The listed test files in
 
 **Contract:** Return lower midpoint: lower + floor((upper-lower)/2).
 
-**Direct tests:** `tests/test_range_center_i32.c`
 
 ## `claudaris_range_intersects_i32`
 
@@ -272,7 +246,6 @@ Every public function below has an enabled direct test. The listed test files in
 
 **Contract:** Closed interval intersection; either inverted interval yields false.
 
-**Direct tests:** `tests/test_range_intersects_i32.c`
 
 ## `claudaris_range_shrink_i32`
 
@@ -282,7 +255,6 @@ Every public function below has an enabled direct test. The listed test files in
 
 **Contract:** Symmetrically shrink a closed range; crossing endpoints fails.
 
-**Direct tests:** `tests/test_range_shrink_i32.c`
 
 ## `claudaris_ratio_between_u32`
 
@@ -292,7 +264,6 @@ Every public function below has an enabled direct test. The listed test files in
 
 **Contract:** Test inclusive ratio bounds. Invalid/zero denominators return false status.
 
-**Direct tests:** `tests/test_ratio_between_u32.c`, `tests/test_uncovered_api_audit.c`
 
 ## `claudaris_ratio_ceil_u32`
 
@@ -302,7 +273,6 @@ Every public function below has an enabled direct test. The listed test files in
 
 **Contract:** Return ceil(numerator/denominator). Zero denominator fails unchanged.
 
-**Direct tests:** `tests/test_ratio_ceil_u32.c`, `tests/test_uncovered_api_audit.c`
 
 ## `claudaris_ratio_round_even_u32`
 
@@ -312,7 +282,6 @@ Every public function below has an enabled direct test. The listed test files in
 
 **Contract:** Round numerator/denominator to nearest integer, ties to even.
 
-**Direct tests:** `tests/test_ratio_round_even_u32.c`, `tests/test_uncovered_api_audit.c`
 
 ## `claudaris_round_to_multiple_i32`
 
@@ -322,7 +291,6 @@ Every public function below has an enabled direct test. The listed test files in
 
 **Contract:** Nearest positive multiple, ties to even; false on invalid step/overflow.
 
-**Direct tests:** `tests/test_round_to_multiple_i32.c`
 
 ## `claudaris_saturating_add_i64`
 
@@ -332,7 +300,6 @@ Every public function below has an enabled direct test. The listed test files in
 
 **Contract:** Return a+b clipped to INT64_MIN..INT64_MAX without signed overflow.
 
-**Direct tests:** `tests/test_uncovered_api_audit.c`
 
 ## `claudaris_saturating_add_u64`
 
@@ -342,7 +309,6 @@ Every public function below has an enabled direct test. The listed test files in
 
 **Contract:** Return min(a+b, UINT64_MAX) without wrapping.
 
-**Direct tests:** `tests/test_uncovered_api_audit.c`
 
 ## `claudaris_saturating_cast_i64_i32`
 
@@ -352,7 +318,6 @@ Every public function below has an enabled direct test. The listed test files in
 
 **Contract:** Clamp value to the int32_t range and return it.
 
-**Direct tests:** `tests/test_saturating_cast_i64_i32.c`
 
 ## `claudaris_saturating_cast_u64_u32`
 
@@ -362,7 +327,6 @@ Every public function below has an enabled direct test. The listed test files in
 
 **Contract:** Clamp value to UINT32_MAX and return it.
 
-**Direct tests:** `tests/test_saturating_cast_u64_u32.c`
 
 ## `claudaris_saturating_mul_u64`
 
@@ -372,7 +336,6 @@ Every public function below has an enabled direct test. The listed test files in
 
 **Contract:** Return min(a b, UINT64_MAX) without wrapping.
 
-**Direct tests:** `tests/test_uncovered_api_audit.c`
 
 ## `claudaris_saturating_sub_i64`
 
@@ -382,7 +345,6 @@ Every public function below has an enabled direct test. The listed test files in
 
 **Contract:** Return a-b clipped to INT64_MIN..INT64_MAX without signed overflow.
 
-**Direct tests:** `tests/test_uncovered_api_audit.c`
 
 ## `claudaris_saturating_sub_u64`
 
@@ -392,7 +354,6 @@ Every public function below has an enabled direct test. The listed test files in
 
 **Contract:** Return max(a-b, 0) without unsigned underflow.
 
-**Direct tests:** `tests/test_uncovered_api_audit.c`
 
 ## `claudaris_size_add_checked_u32`
 
@@ -402,7 +363,6 @@ Every public function below has an enabled direct test. The listed test files in
 
 **Contract:** Add two uint32 size/count values. False for null output or overflow; on failure, leave sum unchanged.
 
-**Direct tests:** `tests/test_offset_range_check_u32.c`, `tests/test_size_add_checked_u32.c`
 
 ## `claudaris_size_mul_checked_u32`
 
@@ -412,7 +372,6 @@ Every public function below has an enabled direct test. The listed test files in
 
 **Contract:** Multiply two uint32 size/count values. False for null output or overflow; on failure, leave product unchanged.
 
-**Direct tests:** `tests/test_size_mul_checked_u32.c`
 
 ## `claudaris_time_convert_ceil_u64`
 
@@ -422,7 +381,6 @@ Every public function below has an enabled direct test. The listed test files in
 
 **Contract:** Store ceil(value numerator/denominator). False on zero denominator, null output, or uint64 result overflow; failure preserves output.
 
-**Direct tests:** `tests/test_time_convert_ceil_u64.c`, `tests/test_time_convert_ceil_u64_extra2.c`, `tests/test_time_ratio_differential.c`
 
 ## `claudaris_time_convert_floor_u64`
 
@@ -432,7 +390,6 @@ Every public function below has an enabled direct test. The listed test files in
 
 **Contract:** Store floor(value numerator/denominator). False on zero denominator, null output, or uint64 result overflow; failure preserves output.
 
-**Direct tests:** `tests/test_time_convert_floor_u64.c`, `tests/test_time_convert_floor_u64_extra2.c`, `tests/test_time_ratio_differential.c`
 
 ## `claudaris_time_duration_absdiff_u64`
 
@@ -442,7 +399,6 @@ Every public function below has an enabled direct test. The listed test files in
 
 **Contract:** Return ordinary unsigned magnitude |a-b|; this is not modular wrap math.
 
-**Direct tests:** `tests/test_time_duration_absdiff_u64.c`, `tests/test_time_duration_absdiff_u64_extra2.c`
 
 ## `claudaris_time_duration_clamp_u64`
 
@@ -452,7 +408,6 @@ Every public function below has an enabled direct test. The listed test files in
 
 **Contract:** Clamp duration to inclusive [lower, upper]. False for invalid bounds or null output; failure leaves result unchanged.
 
-**Direct tests:** `tests/test_time_duration_clamp_u64.c`, `tests/test_time_duration_clamp_u64_extra2.c`
 
 ## `claudaris_time_scale_ratio_u64`
 
@@ -461,5 +416,3 @@ Every public function below has an enabled direct test. The listed test files in
 **Prototype:** `bool claudaris_time_scale_ratio_u64(uint64_t value, uint64_t numerator, uint64_t denominator, uint64_t *result);`
 
 **Contract:** Store nearest-even(value numerator / denominator). False for zero denominator, null output, or uint64 result overflow; failure preserves it.
-
-**Direct tests:** `tests/test_time_scale_ratio_u64.c`, `tests/test_time_scale_ratio_u64_extra2.c`, `tests/test_time_ratio_differential.c`
